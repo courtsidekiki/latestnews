@@ -1,0 +1,903 @@
+{
+  "inputMD5Sum": "0e284d0c5902e78cd2f47a7dfcdf1b9c",
+  "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
+  "updated_at": "2026-12-01 01:20:30",
+  "games": [
+    {
+      "game": {
+        "gameID": "6645186",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "E KY",
+            "short": "Eastern Ky.",
+            "seo": "eastern-ky",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "uac-"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Eastern Ky. Baylor",
+        "url": "/game/6645186",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "BAYLOR",
+            "short": "Baylor",
+            "seo": "baylor",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "5",
+          "description": "",
+          "rank": "20",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "4:30 PM ET",
+        "startTimeEpoch": "1796419800",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 119,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645193",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "GA SOU",
+            "short": "Ga. Southern",
+            "seo": "ga-southern",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sun-belt"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Ga. Southern Stanford",
+        "url": "/game/6645193",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "STAN",
+            "short": "Stanford",
+            "seo": "stanford",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "7",
+          "description": "",
+          "rank": "24",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "4:30 PM ET",
+        "startTimeEpoch": "1796419800",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 126,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645174",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "YALE",
+            "short": "Yale",
+            "seo": "yale",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "ivy-league"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Yale Western Ky.",
+        "url": "/game/6645174",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "W KY",
+            "short": "Western Ky.",
+            "seo": "western-ky",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "7",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "cusa"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "5:00 PM ET",
+        "startTimeEpoch": "1796421600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 107,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645177",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "COLO",
+            "short": "Colorado",
+            "seo": "colorado",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Colorado Illinois",
+        "url": "/game/6645177",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "ILL",
+            "short": "Illinois",
+            "seo": "illinois",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "7",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "5:00 PM ET",
+        "startTimeEpoch": "1796421600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 110,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645189",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "LIPSCO",
+            "short": "Lipscomb",
+            "seo": "lipscomb",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "asun"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Lipscomb Indiana",
+        "url": "/game/6645189",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "IND",
+            "short": "Indiana",
+            "seo": "indiana",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "6",
+          "description": "",
+          "rank": "21",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "5:00 PM ET",
+        "startTimeEpoch": "1796421600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 122,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645197",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "UGA",
+            "short": "Georgia",
+            "seo": "georgia",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Georgia Minnesota",
+        "url": "/game/6645197",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "MINN",
+            "short": "Minnesota",
+            "seo": "minnesota",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "5",
+          "description": "",
+          "rank": "18",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "5:00 PM ET",
+        "startTimeEpoch": "1796421600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 130,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645170",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "PEPPER",
+            "short": "Pepperdine",
+            "seo": "pepperdine",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "wcc"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Pepperdine Texas",
+        "url": "/game/6645170",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "TEXAS",
+            "short": "Texas",
+            "seo": "texas",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "5",
+          "description": "",
+          "rank": "15",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "5:30 PM ET",
+        "startTimeEpoch": "1796423400",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 103,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645187",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "AMER",
+            "short": "American",
+            "seo": "american",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "patriot"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "American Purdue",
+        "url": "/game/6645187",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PURDUE",
+            "short": "Purdue",
+            "seo": "purdue",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "12",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "7:00 PM ET",
+        "startTimeEpoch": "1796428800",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 120,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645192",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "FL A&M",
+            "short": "Florida A&M",
+            "seo": "florida-am",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "swac"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Florida A&M Florida",
+        "url": "/game/6645192",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "FLA",
+            "short": "Florida",
+            "seo": "florida",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "6",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "7:00 PM ET",
+        "startTimeEpoch": "1796428800",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 125,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645175",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "FAIR",
+            "short": "Fairfield",
+            "seo": "fairfield",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "metro"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Fairfield Penn St.",
+        "url": "/game/6645175",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PENNST",
+            "short": "Penn St.",
+            "seo": "penn-st",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "7",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "7:30 PM ET",
+        "startTimeEpoch": "1796430600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 108,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645196",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "TULSA",
+            "short": "Tulsa",
+            "seo": "tulsa",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "american"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Tulsa Kansas",
+        "url": "/game/6645196",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "KANSAS",
+            "short": "Kansas",
+            "seo": "kansas",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "16",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "7:30 PM ET",
+        "startTimeEpoch": "1796430600",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 129,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645171",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "TOWSON",
+            "short": "Towson",
+            "seo": "towson",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "caa"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Towson TCU",
+        "url": "/game/6645171",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "TCU",
+            "short": "TCU",
+            "seo": "tcu",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "17",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "8:00 PM ET",
+        "startTimeEpoch": "1796432400",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 104,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645176",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "INCWRD",
+            "short": "UIW",
+            "seo": "uiw",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "southland"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "UIW SMU",
+        "url": "/game/6645176",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "SMU",
+            "short": "SMU",
+            "seo": "smu",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "3",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "8:00 PM ET",
+        "startTimeEpoch": "1796432400",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 109,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645188",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "BELMNT",
+            "short": "Belmont",
+            "seo": "belmont",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "mvc"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Belmont Vanderbilt",
+        "url": "/game/6645188",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "VANDY",
+            "short": "Vanderbilt",
+            "seo": "vanderbilt",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "3",
+          "description": "",
+          "rank": "14",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "8:00 PM ET",
+        "startTimeEpoch": "1796432400",
+        "gameState": "pre",
+        "startDate": "12/04/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 121,
+        "bracketRound": 1,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 1,
+            "title": "First Round",
+            "subtitle": ""
+          }
+        }
+      }
+    }
+  ]
+}

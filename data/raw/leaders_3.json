@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Assists Per Set",
-  "updated": "Wednesday, November 25, 2026 8:11 am - Through games Tuesday, November 24, 2026",
+  "updated": "Sunday, November 29, 2026 8:11 pm - Through games Sunday, November 29, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -23,9 +23,9 @@
       "Cl": "Sr.",
       "Height": "6-1",
       "Position": "S",
-      "S": "89",
-      "Assists": "1053",
-      "Per Set": "11.83"
+      "S": "92",
+      "Assists": "1095",
+      "Per Set": "11.90"
     },
     {
       "Rank": "3",
@@ -56,9 +56,9 @@
       "Cl": "Jr.",
       "Height": "5-11",
       "Position": "S",
-      "S": "110",
-      "Assists": "1257",
-      "Per Set": "11.43"
+      "S": "113",
+      "Assists": "1286",
+      "Per Set": "11.38"
     },
     {
       "Rank": "6",
@@ -73,6 +73,17 @@
     },
     {
       "Rank": "7",
+      "Name": "Macy Hinshaw",
+      "Team": "Santa Clara",
+      "Cl": "Jr.",
+      "Height": "5-9",
+      "Position": "S",
+      "S": "120",
+      "Assists": "1314",
+      "Per Set": "10.95"
+    },
+    {
+      "Rank": "8",
       "Name": "Caroline Kerr",
       "Team": "Tennessee",
       "Cl": "Sr.",
@@ -83,7 +94,7 @@
       "Per Set": "10.95"
     },
     {
-      "Rank": "8",
+      "Rank": "9",
       "Name": "Alexis Stucky",
       "Team": "Penn St.",
       "Cl": "Sr.",
@@ -94,7 +105,7 @@
       "Per Set": "10.93"
     },
     {
-      "Rank": "9",
+      "Rank": "10",
       "Name": "Kelsey Schenck",
       "Team": "Lipscomb",
       "Cl": "Jr.",
@@ -105,7 +116,7 @@
       "Per Set": "10.93"
     },
     {
-      "Rank": "10",
+      "Rank": "11",
       "Name": "Kaci Johnson",
       "Team": "Lindenwood",
       "Cl": "Jr.",
@@ -116,7 +127,7 @@
       "Per Set": "10.89"
     },
     {
-      "Rank": "11",
+      "Rank": "12",
       "Name": "Deniz Dakak",
       "Team": "American",
       "Cl": "Jr.",
@@ -127,29 +138,29 @@
       "Per Set": "10.88"
     },
     {
-      "Rank": "12",
+      "Rank": "13",
       "Name": "Reese Messer",
       "Team": "Kansas",
       "Cl": "So.",
       "Height": "5-11",
       "Position": "S",
-      "S": "86",
-      "Assists": "934",
-      "Per Set": "10.86"
-    },
-    {
-      "Rank": "13",
-      "Name": "Macy Hinshaw",
-      "Team": "Santa Clara",
-      "Cl": "Jr.",
-      "Height": "5-9",
-      "Position": "S",
-      "S": "116",
-      "Assists": "1255",
-      "Per Set": "10.82"
+      "S": "96",
+      "Assists": "1040",
+      "Per Set": "10.83"
     },
     {
       "Rank": "14",
+      "Name": "Hannah Beauford",
+      "Team": "SMU",
+      "Cl": "Fr.",
+      "Height": "5-11",
+      "Position": "S",
+      "S": "107",
+      "Assists": "1159",
+      "Per Set": "10.83"
+    },
+    {
+      "Rank": "15",
       "Name": "Taylor Anderson",
       "Team": "Purdue",
       "Cl": "Sr.",
@@ -157,17 +168,6 @@
       "Position": "S",
       "S": "104",
       "Assists": "1120",
-      "Per Set": "10.77"
-    },
-    {
-      "Rank": "15",
-      "Name": "Hannah Beauford",
-      "Team": "SMU",
-      "Cl": "Fr.",
-      "Height": "5-11",
-      "Position": "S",
-      "S": "99",
-      "Assists": "1066",
       "Per Set": "10.77"
     },
     {
@@ -232,23 +232,12 @@
       "Cl": "So.",
       "Height": "6-0",
       "Position": "S",
-      "S": "94",
-      "Assists": "999",
-      "Per Set": "10.63"
+      "S": "98",
+      "Assists": "1037",
+      "Per Set": "10.58"
     },
     {
-      "Rank": "-",
-      "Name": "Izzy Starck",
-      "Team": "Pittsburgh",
-      "Cl": "Jr.",
-      "Height": "6-1",
-      "Position": "S",
-      "S": "94",
-      "Assists": "999",
-      "Per Set": "10.63"
-    },
-    {
-      "Rank": "23",
+      "Rank": "22",
       "Name": "Teodora Kri\u010dkovi\u0107",
       "Team": "Indiana",
       "Cl": "So.",
@@ -257,6 +246,17 @@
       "S": "102",
       "Assists": "1076",
       "Per Set": "10.55"
+    },
+    {
+      "Rank": "23",
+      "Name": "Izzy Starck",
+      "Team": "Pittsburgh",
+      "Cl": "Jr.",
+      "Height": "6-1",
+      "Position": "S",
+      "S": "96",
+      "Assists": "1011",
+      "Per Set": "10.53"
     },
     {
       "Rank": "24",
@@ -271,6 +271,17 @@
     },
     {
       "Rank": "25",
+      "Name": "Nikki Quinn",
+      "Team": "Duke",
+      "Cl": "Sr.",
+      "Height": "5-11",
+      "Position": "S",
+      "S": "111",
+      "Assists": "1165",
+      "Per Set": "10.50"
+    },
+    {
+      "Rank": "26",
       "Name": "Rachel Koss",
       "Team": "Abilene Christian",
       "Cl": "Sr.",
@@ -281,7 +292,7 @@
       "Per Set": "10.48"
     },
     {
-      "Rank": "26",
+      "Rank": "27",
       "Name": "Abbigail Pickard",
       "Team": "Northern Ky.",
       "Cl": "So.",
@@ -292,7 +303,7 @@
       "Per Set": "10.47"
     },
     {
-      "Rank": "27",
+      "Rank": "28",
       "Name": "Chloe Wilmot",
       "Team": "Duquesne",
       "Cl": "Sr.",
@@ -303,29 +314,29 @@
       "Per Set": "10.47"
     },
     {
-      "Rank": "28",
-      "Name": "Nikki Quinn",
-      "Team": "Duke",
-      "Cl": "Sr.",
-      "Height": "5-11",
-      "Position": "S",
-      "S": "104",
-      "Assists": "1084",
-      "Per Set": "10.42"
-    },
-    {
       "Rank": "29",
-      "Name": "Stella Swenson",
-      "Team": "Minnesota",
-      "Cl": "So.",
-      "Height": "6-1",
+      "Name": "Alexis Haury",
+      "Team": "Cal Poly",
+      "Cl": "Jr.",
+      "Height": "5-10",
       "Position": "S",
-      "S": "95",
-      "Assists": "990",
-      "Per Set": "10.42"
+      "S": "107",
+      "Assists": "1118",
+      "Per Set": "10.45"
     },
     {
       "Rank": "30",
+      "Name": "Isabela Haggard",
+      "Team": "Baylor",
+      "Cl": "So.",
+      "Height": "5-11",
+      "Position": "S",
+      "S": "108",
+      "Assists": "1127",
+      "Per Set": "10.44"
+    },
+    {
+      "Rank": "31",
       "Name": "Avery Van Hook",
       "Team": "South Dakota",
       "Cl": "Sr.",
@@ -336,7 +347,7 @@
       "Per Set": "10.42"
     },
     {
-      "Rank": "31",
+      "Rank": "32",
       "Name": "Sofia Dawson",
       "Team": "North Florida",
       "Cl": "So.",
@@ -347,7 +358,7 @@
       "Per Set": "10.39"
     },
     {
-      "Rank": "32",
+      "Rank": "33",
       "Name": "Leah Richmond",
       "Team": "Western Mich.",
       "Cl": "So.",
@@ -358,7 +369,7 @@
       "Per Set": "10.38"
     },
     {
-      "Rank": "33",
+      "Rank": "34",
       "Name": "Lexi Thatcher",
       "Team": "Winthrop",
       "Cl": "Sr.",
@@ -369,7 +380,7 @@
       "Per Set": "10.36"
     },
     {
-      "Rank": "34",
+      "Rank": "35",
       "Name": "Caelyn Dumas",
       "Team": "Marist",
       "Cl": "So.",
@@ -380,7 +391,7 @@
       "Per Set": "10.36"
     },
     {
-      "Rank": "35",
+      "Rank": "36",
       "Name": "Grace Purichia",
       "Team": "IU Indy",
       "Cl": "Sr.",
@@ -391,7 +402,7 @@
       "Per Set": "10.35"
     },
     {
-      "Rank": "36",
+      "Rank": "37",
       "Name": "Izora Gragg",
       "Team": "UNC Greensboro",
       "Cl": "Sr.",
@@ -402,7 +413,7 @@
       "Per Set": "10.35"
     },
     {
-      "Rank": "37",
+      "Rank": "38",
       "Name": "Isabel Ostvig",
       "Team": "UMBC",
       "Cl": "Jr.",
@@ -413,51 +424,29 @@
       "Per Set": "10.34"
     },
     {
-      "Rank": "38",
-      "Name": "Isabela Haggard",
-      "Team": "Baylor",
-      "Cl": "So.",
-      "Height": "5-11",
-      "Position": "S",
-      "S": "100",
-      "Assists": "1034",
-      "Per Set": "10.34"
-    },
-    {
       "Rank": "39",
-      "Name": "Alexis Haury",
-      "Team": "Cal Poly",
-      "Cl": "Jr.",
-      "Height": "5-10",
-      "Position": "S",
-      "S": "99",
-      "Assists": "1020",
-      "Per Set": "10.30"
-    },
-    {
-      "Rank": "40",
-      "Name": "Erin Debiec",
-      "Team": "Colorado St.",
-      "Cl": "Jr.",
+      "Name": "Stella Swenson",
+      "Team": "Minnesota",
+      "Cl": "So.",
       "Height": "6-1",
       "Position": "S",
-      "S": "94",
-      "Assists": "966",
+      "S": "98",
+      "Assists": "1007",
       "Per Set": "10.28"
     },
     {
-      "Rank": "41",
+      "Rank": "40",
       "Name": "Nayelis Cabello",
       "Team": "Louisville",
       "Cl": "Jr.",
       "Height": "6-0",
       "Position": "S",
-      "S": "92",
-      "Assists": "943",
+      "S": "101",
+      "Assists": "1035",
       "Per Set": "10.25"
     },
     {
-      "Rank": "42",
+      "Rank": "41",
       "Name": "Jackie Matias",
       "Team": "Oregon St.",
       "Cl": "Sr.",
@@ -468,18 +457,40 @@
       "Per Set": "10.22"
     },
     {
-      "Rank": "43",
-      "Name": "Abby Schomers",
-      "Team": "UCF",
-      "Cl": "Sr.",
-      "Height": "6-0",
+      "Rank": "42",
+      "Name": "Anna Flores",
+      "Team": "California",
+      "Cl": "Fr.",
+      "Height": "6-1",
       "Position": "S",
-      "S": "75",
-      "Assists": "765",
-      "Per Set": "10.20"
+      "S": "121",
+      "Assists": "1235",
+      "Per Set": "10.21"
+    },
+    {
+      "Rank": "43",
+      "Name": "Ariana Rodriguez",
+      "Team": "Miami (FL)",
+      "Cl": "Sr.",
+      "Height": "5-10",
+      "Position": "S",
+      "S": "97",
+      "Assists": "990",
+      "Per Set": "10.21"
     },
     {
       "Rank": "44",
+      "Name": "Adrianna Arquette",
+      "Team": "Hawaii",
+      "Cl": "Jr.",
+      "Height": "5-10",
+      "Position": "S",
+      "S": "109",
+      "Assists": "1111",
+      "Per Set": "10.19"
+    },
+    {
+      "Rank": "45",
       "Name": "Mia Starr",
       "Team": "UC Davis",
       "Cl": "Sr.",
@@ -490,7 +501,7 @@
       "Per Set": "10.18"
     },
     {
-      "Rank": "45",
+      "Rank": "46",
       "Name": "Lana Rnjak",
       "Team": "UTRGV",
       "Cl": "Fr.",
@@ -498,17 +509,6 @@
       "Position": "S",
       "S": "107",
       "Assists": "1088",
-      "Per Set": "10.17"
-    },
-    {
-      "Rank": "46",
-      "Name": "Anna Flores",
-      "Team": "California",
-      "Cl": "Fr.",
-      "Height": "6-1",
-      "Position": "S",
-      "S": "115",
-      "Assists": "1169",
       "Per Set": "10.17"
     },
     {
@@ -524,17 +524,6 @@
     },
     {
       "Rank": "48",
-      "Name": "Adrianna Arquette",
-      "Team": "Hawaii",
-      "Cl": "Jr.",
-      "Height": "5-10",
-      "Position": "S",
-      "S": "106",
-      "Assists": "1073",
-      "Per Set": "10.12"
-    },
-    {
-      "Rank": "49",
       "Name": "Jenna Meitzler",
       "Team": "Iowa",
       "Cl": "Jr.",
@@ -545,15 +534,26 @@
       "Per Set": "10.12"
     },
     {
-      "Rank": "50",
-      "Name": "Kylie Munday",
-      "Team": "San Diego",
-      "Cl": "Jr.",
-      "Height": "5-10",
+      "Rank": "49",
+      "Name": "Alison Ohlinger",
+      "Team": "Samford",
+      "Cl": "Fr.",
+      "Height": "5-11",
       "Position": "S",
-      "S": "92",
-      "Assists": "930",
-      "Per Set": "10.11"
+      "S": "98",
+      "Assists": "989",
+      "Per Set": "10.09"
+    },
+    {
+      "Rank": "50",
+      "Name": "Erin Debiec",
+      "Team": "Colorado St.",
+      "Cl": "Jr.",
+      "Height": "6-1",
+      "Position": "S",
+      "S": "99",
+      "Assists": "998",
+      "Per Set": "10.08"
     }
   ]
 }
