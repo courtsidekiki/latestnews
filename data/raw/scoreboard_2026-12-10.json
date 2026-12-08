@@ -1,0 +1,263 @@
+{
+  "inputMD5Sum": "70893082d76df0f8dd0a5dd143f5ebdd",
+  "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
+  "updated_at": "2026-12-08 01:27:46",
+  "games": [
+    {
+      "game": {
+        "gameID": "6645218",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "AZ ST",
+            "short": "Arizona St.",
+            "seo": "arizona-st",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "3",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Arizona St. SMU",
+        "url": "/game/6645218",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "SMU",
+            "short": "SMU",
+            "seo": "smu",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "1:00 PM ET",
+        "startTimeEpoch": "1796925600",
+        "gameState": "pre",
+        "startDate": "12/10/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 303,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645219",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "TENN",
+            "short": "Tennessee",
+            "seo": "tennessee",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Tennessee Louisville",
+        "url": "/game/6645219",
+        "network": "",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "LOUIS",
+            "short": "Louisville",
+            "seo": "louisville",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "3:30 PM ET",
+        "startTimeEpoch": "1796934600",
+        "gameState": "pre",
+        "startDate": "12/10/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 304,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645223",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "KANSAS",
+            "short": "Kansas",
+            "seo": "kansas",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Kansas Pittsburgh",
+        "url": "/game/6645223",
+        "network": "ESPN2",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PITT",
+            "short": "Pittsburgh",
+            "seo": "pittsburgh",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "7:00 PM ET",
+        "startTimeEpoch": "1796947200",
+        "gameState": "pre",
+        "startDate": "12/10/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 308,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645222",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "BYU",
+            "short": "BYU",
+            "seo": "byu",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "3",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-12"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "BYU Florida",
+        "url": "/game/6645222",
+        "network": "ESPN2",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "FLA",
+            "short": "Florida",
+            "seo": "florida",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "9:30 PM ET",
+        "startTimeEpoch": "1796956200",
+        "gameState": "pre",
+        "startDate": "12/10/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 307,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    }
+  ]
+}

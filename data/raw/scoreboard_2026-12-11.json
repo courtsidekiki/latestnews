@@ -1,0 +1,263 @@
+{
+  "inputMD5Sum": "c3b1d16428698e5bdf51f55c76958ff2",
+  "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
+  "updated_at": "2026-12-08 01:28:15",
+  "games": [
+    {
+      "game": {
+        "gameID": "6645221",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "IND",
+            "short": "Indiana",
+            "seo": "indiana",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "6",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Indiana Wisconsin",
+        "url": "/game/6645221",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "WISC",
+            "short": "Wisconsin",
+            "seo": "wisconsin",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "12:00 PM ET",
+        "startTimeEpoch": "1797008400",
+        "gameState": "pre",
+        "startDate": "12/11/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 306,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645220",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "PURDUE",
+            "short": "Purdue",
+            "seo": "purdue",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "4",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Purdue Kentucky",
+        "url": "/game/6645220",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "UK",
+            "short": "Kentucky",
+            "seo": "kentucky",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "2:30 PM ET",
+        "startTimeEpoch": "1797017400",
+        "gameState": "pre",
+        "startDate": "12/11/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 305,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645217",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "OREGN",
+            "short": "Oregon",
+            "seo": "oregon",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "3",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Oregon Penn St.",
+        "url": "/game/6645217",
+        "network": "ESPN2",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PENNST",
+            "short": "Penn St.",
+            "seo": "penn-st",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "6:30 PM ET",
+        "startTimeEpoch": "1797031800",
+        "gameState": "pre",
+        "startDate": "12/11/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 302,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645216",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "TEXAS",
+            "short": "Texas",
+            "seo": "texas",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "5",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "sec"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Texas Nebraska",
+        "url": "/game/6645216",
+        "network": "ESPN2",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "NEB",
+            "short": "Nebraska",
+            "seo": "nebraska",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "9:00 PM ET",
+        "startTimeEpoch": "1797040800",
+        "gameState": "pre",
+        "startDate": "12/11/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 301,
+        "bracketRound": 3,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 3,
+            "title": "Third Round",
+            "subtitle": ""
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Points Per Set",
-  "updated": "Sunday, November 29, 2026 8:11 pm - Through games Sunday, November 29, 2026",
+  "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -12,12 +12,12 @@
       "Cl": "Sr.",
       "Height": "6-4",
       "Position": "RS",
-      "S": "91",
-      "Kills": "463",
-      "Aces": "32",
+      "S": "97",
+      "Kills": "490",
+      "Aces": "33",
       "Block Solos": "4",
-      "Block Assists": "101",
-      "Per Set": "6.04"
+      "Block Assists": "108",
+      "Per Set": "5.99"
     },
     {
       "Rank": "2",
@@ -68,12 +68,12 @@
       "Cl": "Sr.",
       "Height": "6-6",
       "Position": "RS",
-      "S": "103",
-      "Kills": "514",
-      "Aces": "27",
+      "S": "110",
+      "Kills": "551",
+      "Aces": "30",
       "Block Solos": "3",
-      "Block Assists": "87",
-      "Per Set": "5.70"
+      "Block Assists": "94",
+      "Per Set": "5.74"
     },
     {
       "Rank": "6",
@@ -82,68 +82,68 @@
       "Cl": "Sr.",
       "Height": "6-0",
       "Position": "OH",
-      "S": "116",
-      "Kills": "596",
+      "S": "119",
+      "Kills": "611",
       "Aces": "23",
       "Block Solos": "1",
-      "Block Assists": "61",
-      "Per Set": "5.61"
+      "Block Assists": "62",
+      "Per Set": "5.60"
     },
     {
       "Rank": "7",
-      "Name": "Carson Tyler",
-      "Team": "Marquette",
-      "Cl": "Jr.",
-      "Height": "5-10",
-      "Position": "OH",
-      "S": "104",
-      "Kills": "477",
-      "Aces": "64",
-      "Block Solos": "6",
-      "Block Assists": "45",
-      "Per Set": "5.48"
-    },
-    {
-      "Rank": "8",
       "Name": "Ksenia Rakhmanchik",
       "Team": "Baylor",
       "Cl": "So.",
       "Height": "6-0",
       "Position": "OH",
-      "S": "107",
-      "Kills": "535",
-      "Aces": "21",
-      "Block Solos": "5",
-      "Block Assists": "41",
-      "Per Set": "5.43"
+      "S": "112",
+      "Kills": "567",
+      "Aces": "23",
+      "Block Solos": "7",
+      "Block Assists": "45",
+      "Per Set": "5.53"
     },
     {
-      "Rank": "9",
+      "Rank": "8",
       "Name": "Suli Davis",
       "Team": "SMU",
       "Cl": "So.",
       "Height": "6-2",
       "Position": "OH",
-      "S": "107",
-      "Kills": "504",
-      "Aces": "31",
+      "S": "115",
+      "Kills": "554",
+      "Aces": "32",
       "Block Solos": "11",
-      "Block Assists": "54",
-      "Per Set": "5.36"
+      "Block Assists": "59",
+      "Per Set": "5.45"
     },
     {
-      "Rank": "-",
+      "Rank": "9",
+      "Name": "Carson Tyler",
+      "Team": "Marquette",
+      "Cl": "Jr.",
+      "Height": "5-10",
+      "Position": "OH",
+      "S": "110",
+      "Kills": "498",
+      "Aces": "66",
+      "Block Solos": "6",
+      "Block Assists": "49",
+      "Per Set": "5.40"
+    },
+    {
+      "Rank": "10",
       "Name": "Sylvie Zgonc",
       "Team": "South Dakota St.",
       "Cl": "Sr.",
       "Height": "5-11",
       "Position": "OH",
-      "S": "107",
-      "Kills": "523",
+      "S": "110",
+      "Kills": "533",
       "Aces": "25",
       "Block Solos": "7",
-      "Block Assists": "36",
-      "Per Set": "5.36"
+      "Block Assists": "37",
+      "Per Set": "5.30"
     },
     {
       "Rank": "11",
@@ -152,15 +152,29 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "OH",
-      "S": "96",
-      "Kills": "437",
-      "Aces": "46",
-      "Block Solos": "6",
+      "S": "102",
+      "Kills": "462",
+      "Aces": "53",
+      "Block Solos": "7",
       "Block Assists": "33",
-      "Per Set": "5.27"
+      "Per Set": "5.28"
     },
     {
       "Rank": "12",
+      "Name": "Kyndal Stowers",
+      "Team": "Texas A&M",
+      "Cl": "Jr.",
+      "Height": "5-11",
+      "Position": "OH",
+      "S": "92",
+      "Kills": "418",
+      "Aces": "32",
+      "Block Solos": "4",
+      "Block Assists": "49",
+      "Per Set": "5.20"
+    },
+    {
+      "Rank": "13",
       "Name": "Kiera Hamilton",
       "Team": "George Mason",
       "Cl": "So.",
@@ -174,35 +188,35 @@
       "Per Set": "5.14"
     },
     {
-      "Rank": "13",
-      "Name": "Kyndal Stowers",
-      "Team": "Texas A&M",
-      "Cl": "Jr.",
-      "Height": "5-11",
+      "Rank": "14",
+      "Name": "Mckenna Wucherer",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Height": "6-1",
       "Position": "OH",
-      "S": "84",
-      "Kills": "376",
-      "Aces": "29",
-      "Block Solos": "4",
-      "Block Assists": "42",
-      "Per Set": "5.12"
+      "S": "105",
+      "Kills": "451",
+      "Aces": "52",
+      "Block Solos": "3",
+      "Block Assists": "60",
+      "Per Set": "5.10"
     },
     {
-      "Rank": "14",
+      "Rank": "15",
       "Name": "Taylor Stanley",
       "Team": "Kansas",
       "Cl": "Fr.",
       "Height": "6-3",
       "Position": "OH",
-      "S": "99",
-      "Kills": "422",
-      "Aces": "35",
+      "S": "107",
+      "Kills": "455",
+      "Aces": "36",
       "Block Solos": "2",
-      "Block Assists": "91",
-      "Per Set": "5.10"
+      "Block Assists": "101",
+      "Per Set": "5.08"
     },
     {
-      "Rank": "15",
+      "Rank": "16",
       "Name": "Sydney Nolan",
       "Team": "Cincinnati",
       "Cl": "Sr.",
@@ -216,7 +230,7 @@
       "Per Set": "5.02"
     },
     {
-      "Rank": "16",
+      "Rank": "17",
       "Name": "Alida Bennour",
       "Team": "Georgia Tech",
       "Cl": "Fr.",
@@ -230,35 +244,7 @@
       "Per Set": "5.01"
     },
     {
-      "Rank": "17",
-      "Name": "Mckenna Wucherer",
-      "Team": "Minnesota",
-      "Cl": "Sr.",
-      "Height": "6-1",
-      "Position": "OH",
-      "S": "98",
-      "Kills": "411",
-      "Aces": "48",
-      "Block Solos": "3",
-      "Block Assists": "57",
-      "Per Set": "5.01"
-    },
-    {
       "Rank": "18",
-      "Name": "Ana Burilovic",
-      "Team": "Colorado",
-      "Cl": "Sr.",
-      "Height": "6-1",
-      "Position": "OH",
-      "S": "101",
-      "Kills": "435",
-      "Aces": "39",
-      "Block Solos": "9",
-      "Block Assists": "44",
-      "Per Set": "5.00"
-    },
-    {
-      "Rank": "19",
       "Name": "Sara van Gisteren",
       "Team": "LIU",
       "Cl": "Sr.",
@@ -272,7 +258,7 @@
       "Per Set": "4.99"
     },
     {
-      "Rank": "20",
+      "Rank": "19",
       "Name": "Addison Massey",
       "Team": "Kansas St.",
       "Cl": "Fr.",
@@ -286,21 +272,49 @@
       "Per Set": "4.98"
     },
     {
+      "Rank": "20",
+      "Name": "Ana Burilovic",
+      "Team": "Colorado",
+      "Cl": "Sr.",
+      "Height": "6-1",
+      "Position": "OH",
+      "S": "104",
+      "Kills": "442",
+      "Aces": "41",
+      "Block Solos": "10",
+      "Block Assists": "46",
+      "Per Set": "4.96"
+    },
+    {
       "Rank": "21",
       "Name": "Kennedi Rogers",
       "Team": "Tennessee",
       "Cl": "So.",
       "Height": "5-10",
       "Position": "OH",
-      "S": "93",
-      "Kills": "420",
-      "Aces": "15",
+      "S": "100",
+      "Kills": "450",
+      "Aces": "16",
       "Block Solos": "5",
-      "Block Assists": "42",
-      "Per Set": "4.96"
+      "Block Assists": "48",
+      "Per Set": "4.95"
     },
     {
       "Rank": "22",
+      "Name": "Noemie Glover",
+      "Team": "Arizona St.",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OPP",
+      "S": "116",
+      "Kills": "510",
+      "Aces": "6",
+      "Block Solos": "7",
+      "Block Assists": "101",
+      "Per Set": "4.94"
+    },
+    {
+      "Rank": "23",
       "Name": "Victoria Marthaler",
       "Team": "Sacramento St.",
       "Cl": "Jr.",
@@ -311,20 +325,6 @@
       "Aces": "38",
       "Block Solos": "5",
       "Block Assists": "38",
-      "Per Set": "4.92"
-    },
-    {
-      "Rank": "23",
-      "Name": "Becca Kelley",
-      "Team": "TCU",
-      "Cl": "Jr.",
-      "Height": "6-3",
-      "Position": "OH",
-      "S": "102",
-      "Kills": "443",
-      "Aces": "17",
-      "Block Solos": "10",
-      "Block Assists": "64",
       "Per Set": "4.92"
     },
     {
@@ -357,16 +357,16 @@
     },
     {
       "Rank": "26",
-      "Name": "Torrey Stafford",
-      "Team": "Texas",
-      "Cl": "Sr.",
-      "Height": "6-2",
+      "Name": "Becca Kelley",
+      "Team": "TCU",
+      "Cl": "Jr.",
+      "Height": "6-3",
       "Position": "OH",
-      "S": "88",
-      "Kills": "394",
-      "Aces": "19",
-      "Block Solos": "1",
-      "Block Assists": "33",
+      "S": "109",
+      "Kills": "468",
+      "Aces": "20",
+      "Block Solos": "10",
+      "Block Assists": "70",
       "Per Set": "4.89"
     },
     {
@@ -385,6 +385,20 @@
     },
     {
       "Rank": "28",
+      "Name": "Torrey Stafford",
+      "Team": "Texas",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OH",
+      "S": "95",
+      "Kills": "424",
+      "Aces": "22",
+      "Block Solos": "1",
+      "Block Assists": "34",
+      "Per Set": "4.88"
+    },
+    {
+      "Rank": "29",
       "Name": "Cate Shanahan",
       "Team": "Santa Clara",
       "Cl": "Jr.",
@@ -398,7 +412,7 @@
       "Per Set": "4.88"
     },
     {
-      "Rank": "29",
+      "Rank": "30",
       "Name": "Lily Dykstra",
       "Team": "UNI",
       "Cl": "Sr.",
@@ -412,7 +426,7 @@
       "Per Set": "4.87"
     },
     {
-      "Rank": "30",
+      "Rank": "31",
       "Name": "Ashby Zubchevich",
       "Team": "Duke",
       "Cl": "So.",
@@ -426,21 +440,21 @@
       "Per Set": "4.86"
     },
     {
-      "Rank": "31",
+      "Rank": "32",
       "Name": "Maria Tabacuks",
       "Team": "LMU (CA)",
       "Cl": "Fr.",
       "Height": "6-4",
       "Position": "OH",
-      "S": "108",
-      "Kills": "460",
+      "S": "111",
+      "Kills": "479",
       "Aces": "26",
       "Block Solos": "5",
       "Block Assists": "57",
-      "Per Set": "4.81"
+      "Per Set": "4.85"
     },
     {
-      "Rank": "32",
+      "Rank": "33",
       "Name": "Kalista Lukovich",
       "Team": "Eastern Wash.",
       "Cl": "Sr.",
@@ -452,20 +466,6 @@
       "Block Solos": "13",
       "Block Assists": "33",
       "Per Set": "4.78"
-    },
-    {
-      "Rank": "33",
-      "Name": "Noemie Glover",
-      "Team": "Arizona St.",
-      "Cl": "Sr.",
-      "Height": "6-2",
-      "Position": "OPP",
-      "S": "109",
-      "Kills": "462",
-      "Aces": "4",
-      "Block Solos": "7",
-      "Block Assists": "91",
-      "Per Set": "4.76"
     },
     {
       "Rank": "34",
@@ -497,20 +497,6 @@
     },
     {
       "Rank": "36",
-      "Name": "Reagan Barth",
-      "Team": "Ga. Southern",
-      "Cl": "Sr.",
-      "Height": "6-0",
-      "Position": "OH",
-      "S": "106",
-      "Kills": "421",
-      "Aces": "37",
-      "Block Solos": "12",
-      "Block Assists": "54",
-      "Per Set": "4.69"
-    },
-    {
-      "Rank": "-",
       "Name": "Gabrielle Gilbert",
       "Team": "Norfolk St.",
       "Cl": "Sr.",
@@ -522,6 +508,20 @@
       "Block Solos": "7",
       "Block Assists": "24",
       "Per Set": "4.69"
+    },
+    {
+      "Rank": "37",
+      "Name": "Reagan Barth",
+      "Team": "Ga. Southern",
+      "Cl": "Sr.",
+      "Height": "6-0",
+      "Position": "OH",
+      "S": "109",
+      "Kills": "432",
+      "Aces": "38",
+      "Block Solos": "12",
+      "Block Assists": "55",
+      "Per Set": "4.67"
     },
     {
       "Rank": "38",
@@ -595,34 +595,6 @@
     },
     {
       "Rank": "43",
-      "Name": "Paige Bennett",
-      "Team": "Winthrop",
-      "Cl": "Jr.",
-      "Height": "6-0",
-      "Position": "OH",
-      "S": "98",
-      "Kills": "406",
-      "Aces": "32",
-      "Block Solos": "5",
-      "Block Assists": "17",
-      "Per Set": "4.61"
-    },
-    {
-      "Rank": "44",
-      "Name": "Morgan Gaerte",
-      "Team": "Kentucky",
-      "Cl": "Jr.",
-      "Height": "6-5",
-      "Position": "OH",
-      "S": "89",
-      "Kills": "355",
-      "Aces": "13",
-      "Block Solos": "4",
-      "Block Assists": "75",
-      "Per Set": "4.60"
-    },
-    {
-      "Rank": "45",
       "Name": "Ally Cordes",
       "Team": "Samford",
       "Cl": "Sr.",
@@ -636,7 +608,7 @@
       "Per Set": "4.59"
     },
     {
-      "Rank": "46",
+      "Rank": "44",
       "Name": "Sydney Jones",
       "Team": "Houston",
       "Cl": "Jr.",
@@ -650,7 +622,21 @@
       "Per Set": "4.59"
     },
     {
-      "Rank": "47",
+      "Rank": "45",
+      "Name": "Morgan Gaerte",
+      "Team": "Kentucky",
+      "Cl": "Jr.",
+      "Height": "6-5",
+      "Position": "OH",
+      "S": "95",
+      "Kills": "376",
+      "Aces": "17",
+      "Block Solos": "5",
+      "Block Assists": "75",
+      "Per Set": "4.58"
+    },
+    {
+      "Rank": "46",
       "Name": "Ema Petkovic",
       "Team": "UTRGV",
       "Cl": "So.",
@@ -664,7 +650,7 @@
       "Per Set": "4.58"
     },
     {
-      "Rank": "48",
+      "Rank": "47",
       "Name": "Ella Demetrician",
       "Team": "Michigan",
       "Cl": "Jr.",
@@ -676,6 +662,20 @@
       "Block Solos": "7",
       "Block Assists": "27",
       "Per Set": "4.58"
+    },
+    {
+      "Rank": "48",
+      "Name": "Paige Bennett",
+      "Team": "Winthrop",
+      "Cl": "Jr.",
+      "Height": "6-0",
+      "Position": "OH",
+      "S": "101",
+      "Kills": "415",
+      "Aces": "32",
+      "Block Solos": "5",
+      "Block Assists": "18",
+      "Per Set": "4.56"
     },
     {
       "Rank": "49",

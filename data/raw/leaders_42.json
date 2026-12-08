@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Aces Per Set",
-  "updated": "Sunday, November 29, 2026 8:11 pm - Through games Sunday, November 29, 2026",
+  "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -29,17 +29,6 @@
     },
     {
       "Rank": "3",
-      "Name": "Carson Tyler",
-      "Team": "Marquette",
-      "Cl": "Jr.",
-      "Height": "5-10",
-      "Position": "OH",
-      "S": "104",
-      "Aces": "64",
-      "Per Set": ".62"
-    },
-    {
-      "Rank": "4",
       "Name": "Helena Vukovic",
       "Team": "Col. of Charleston",
       "Cl": "Jr.",
@@ -50,7 +39,7 @@
       "Per Set": ".60"
     },
     {
-      "Rank": "5",
+      "Rank": "4",
       "Name": "Maja Daca",
       "Team": "UConn",
       "Cl": "So.",
@@ -58,6 +47,17 @@
       "Position": "OH",
       "S": "103",
       "Aces": "62",
+      "Per Set": ".60"
+    },
+    {
+      "Rank": "5",
+      "Name": "Carson Tyler",
+      "Team": "Marquette",
+      "Cl": "Jr.",
+      "Height": "5-10",
+      "Position": "OH",
+      "S": "110",
+      "Aces": "66",
       "Per Set": ".60"
     },
     {
@@ -73,6 +73,17 @@
     },
     {
       "Rank": "7",
+      "Name": "Kendall Beshear",
+      "Team": "Cal Poly",
+      "Cl": "Jr.",
+      "Height": "5-11",
+      "Position": "OH",
+      "S": "111",
+      "Aces": "65",
+      "Per Set": ".59"
+    },
+    {
+      "Rank": "8",
       "Name": "Mya Ball",
       "Team": "Loyola Chicago",
       "Cl": "So.",
@@ -83,7 +94,7 @@
       "Per Set": ".58"
     },
     {
-      "Rank": "8",
+      "Rank": "9",
       "Name": "Ema Petkovic",
       "Team": "UTRGV",
       "Cl": "So.",
@@ -91,17 +102,6 @@
       "Position": "RS",
       "S": "74",
       "Aces": "43",
-      "Per Set": ".58"
-    },
-    {
-      "Rank": "9",
-      "Name": "Kendall Beshear",
-      "Team": "Cal Poly",
-      "Cl": "Jr.",
-      "Height": "5-11",
-      "Position": "OH",
-      "S": "107",
-      "Aces": "62",
       "Per Set": ".58"
     },
     {
@@ -183,6 +183,28 @@
     },
     {
       "Rank": "17",
+      "Name": "Brooklyn DeLeye",
+      "Team": "Kentucky",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OH",
+      "S": "102",
+      "Aces": "53",
+      "Per Set": ".52"
+    },
+    {
+      "Rank": "18",
+      "Name": "Ava Poinsett",
+      "Team": "Yale",
+      "Cl": "So.",
+      "Height": "6-0",
+      "Position": "OH",
+      "S": "93",
+      "Aces": "48",
+      "Per Set": ".52"
+    },
+    {
+      "Rank": "19",
       "Name": "Kalina Calvillo",
       "Team": "Troy",
       "Cl": "Jr.",
@@ -193,7 +215,7 @@
       "Per Set": ".52"
     },
     {
-      "Rank": "18",
+      "Rank": "20",
       "Name": "Emma Isroff",
       "Team": "Canisius",
       "Cl": "Jr.",
@@ -204,29 +226,18 @@
       "Per Set": ".51"
     },
     {
-      "Rank": "19",
+      "Rank": "21",
       "Name": "Kate Rush",
       "Team": "Western Ky.",
       "Cl": "So.",
       "Height": "6-0",
       "Position": "S",
-      "S": "111",
-      "Aces": "57",
+      "S": "115",
+      "Aces": "59",
       "Per Set": ".51"
     },
     {
-      "Rank": "20",
-      "Name": "Ava Poinsett",
-      "Team": "Yale",
-      "Cl": "So.",
-      "Height": "6-0",
-      "Position": "OH",
-      "S": "86",
-      "Aces": "44",
-      "Per Set": ".51"
-    },
-    {
-      "Rank": "21",
+      "Rank": "22",
       "Name": "Kennedy Louisell",
       "Team": "James Madison",
       "Cl": "Sr.",
@@ -237,7 +248,7 @@
       "Per Set": ".50"
     },
     {
-      "Rank": "22",
+      "Rank": "23",
       "Name": "Addie Huber",
       "Team": "Loyola Maryland",
       "Cl": "So.",
@@ -281,7 +292,7 @@
       "Per Set": ".50"
     },
     {
-      "Rank": "26",
+      "Rank": "27",
       "Name": "Breylan Fairley",
       "Team": "N.C. Central",
       "Cl": "Fr.",
@@ -292,7 +303,18 @@
       "Per Set": ".50"
     },
     {
-      "Rank": "27",
+      "Rank": "-",
+      "Name": "Mckenna Wucherer",
+      "Team": "Minnesota",
+      "Cl": "Sr.",
+      "Height": "6-1",
+      "Position": "OH",
+      "S": "105",
+      "Aces": "52",
+      "Per Set": ".50"
+    },
+    {
+      "Rank": "29",
       "Name": "Gabi Zachariasen",
       "Team": "South Dakota",
       "Cl": "Fr.",
@@ -303,18 +325,7 @@
       "Per Set": ".49"
     },
     {
-      "Rank": "28",
-      "Name": "Mckenna Wucherer",
-      "Team": "Minnesota",
-      "Cl": "Sr.",
-      "Height": "6-1",
-      "Position": "OH",
-      "S": "98",
-      "Aces": "48",
-      "Per Set": ".49"
-    },
-    {
-      "Rank": "29",
+      "Rank": "30",
       "Name": "Tekoa Barnes",
       "Team": "Oklahoma",
       "Cl": "So.",
@@ -325,56 +336,23 @@
       "Per Set": ".49"
     },
     {
-      "Rank": "30",
-      "Name": "Ines Losada",
-      "Team": "Colorado",
-      "Cl": "So.",
-      "Height": "6-1",
-      "Position": "OH",
-      "S": "84",
-      "Aces": "41",
-      "Per Set": ".49"
-    },
-    {
       "Rank": "31",
-      "Name": "Maya Harris",
-      "Team": "Illinois",
-      "Cl": "Fr.",
-      "Height": "6-0",
-      "Position": "OH",
-      "S": "111",
-      "Aces": "54",
-      "Per Set": ".49"
-    },
-    {
-      "Rank": "32",
       "Name": "Ariana Rodriguez",
       "Team": "Miami (FL)",
       "Cl": "Sr.",
       "Height": "5-10",
       "Position": "S",
-      "S": "97",
-      "Aces": "47",
-      "Per Set": ".48"
+      "S": "103",
+      "Aces": "50",
+      "Per Set": ".49"
     },
     {
-      "Rank": "33",
+      "Rank": "32",
       "Name": "Gabriella Burdier",
       "Team": "Central Conn. St.",
       "Cl": "So.",
       "Height": "-",
       "Position": "DS",
-      "S": "96",
-      "Aces": "46",
-      "Per Set": ".48"
-    },
-    {
-      "Rank": "-",
-      "Name": "Brooklyn DeLeye",
-      "Team": "Kentucky",
-      "Cl": "Sr.",
-      "Height": "6-2",
-      "Position": "OH",
       "S": "96",
       "Aces": "46",
       "Per Set": ".48"
@@ -391,7 +369,7 @@
       "Per Set": ".48"
     },
     {
-      "Rank": "36",
+      "Rank": "34",
       "Name": "Gabi Martinez",
       "Team": "UC Santa Barbara",
       "Cl": "So.",
@@ -402,18 +380,29 @@
       "Per Set": ".47"
     },
     {
-      "Rank": "37",
-      "Name": "Kaira Knox",
-      "Team": "Western Ky.",
+      "Rank": "35",
+      "Name": "Ines Losada",
+      "Team": "Colorado",
       "Cl": "So.",
-      "Height": "5-9",
-      "Position": "RS",
-      "S": "111",
-      "Aces": "52",
+      "Height": "6-1",
+      "Position": "OH",
+      "S": "87",
+      "Aces": "41",
       "Per Set": ".47"
     },
     {
-      "Rank": "38",
+      "Rank": "36",
+      "Name": "Maya Harris",
+      "Team": "Illinois",
+      "Cl": "Fr.",
+      "Height": "6-0",
+      "Position": "OH",
+      "S": "119",
+      "Aces": "56",
+      "Per Set": ".47"
+    },
+    {
+      "Rank": "37",
       "Name": "Ava Harrington",
       "Team": "Princeton",
       "Cl": "Sr.",
@@ -424,7 +413,7 @@
       "Per Set": ".46"
     },
     {
-      "Rank": "39",
+      "Rank": "38",
       "Name": "Emma Neukirchen",
       "Team": "San Francisco",
       "Cl": "Fr.",
@@ -435,7 +424,29 @@
       "Per Set": ".46"
     },
     {
+      "Rank": "39",
+      "Name": "Kaira Knox",
+      "Team": "Western Ky.",
+      "Cl": "So.",
+      "Height": "5-9",
+      "Position": "RS",
+      "S": "115",
+      "Aces": "53",
+      "Per Set": ".46"
+    },
+    {
       "Rank": "40",
+      "Name": "Valentina Vaulet",
+      "Team": "Oregon",
+      "Cl": "Sr.",
+      "Height": "6-1",
+      "Position": "OH",
+      "S": "102",
+      "Aces": "47",
+      "Per Set": ".46"
+    },
+    {
+      "Rank": "41",
       "Name": "Rayishon Jackman",
       "Team": "Alabama A&M",
       "Cl": "Jr.",
@@ -446,7 +457,7 @@
       "Per Set": ".46"
     },
     {
-      "Rank": "41",
+      "Rank": "42",
       "Name": "Jeryn Hildenbrand",
       "Team": "Portland",
       "Cl": "So.",
@@ -457,7 +468,7 @@
       "Per Set": ".45"
     },
     {
-      "Rank": "42",
+      "Rank": "43",
       "Name": "Sydney McKay",
       "Team": "High Point",
       "Cl": "So.",
@@ -468,7 +479,7 @@
       "Per Set": ".45"
     },
     {
-      "Rank": "43",
+      "Rank": "44",
       "Name": "Karlotta Kattai",
       "Team": "Niagara",
       "Cl": "Jr.",
@@ -490,7 +501,7 @@
       "Per Set": ".45"
     },
     {
-      "Rank": "45",
+      "Rank": "46",
       "Name": "Courtney Nix",
       "Team": "Delaware St.",
       "Cl": "Sr.",
@@ -498,17 +509,6 @@
       "Position": "L/DS",
       "S": "109",
       "Aces": "49",
-      "Per Set": ".45"
-    },
-    {
-      "Rank": "46",
-      "Name": "Eva Rovello",
-      "Team": "Coppin St.",
-      "Cl": "Jr.",
-      "Height": "6-1",
-      "Position": "S",
-      "S": "123",
-      "Aces": "55",
       "Per Set": ".45"
     },
     {
