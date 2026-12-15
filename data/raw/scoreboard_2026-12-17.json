@@ -1,35 +1,12 @@
 {
-  "inputMD5Sum": "3de4cd334459692a6d2ab30e51af0360",
+  "inputMD5Sum": "82621e973c7142bcb1f0793da6d89981",
   "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
-  "updated_at": "2026-12-15 09:38:55",
+  "updated_at": "2026-12-15 16:18:49",
   "games": [
     {
       "game": {
         "gameID": "6645228",
         "away": {
-          "score": "",
-          "names": {
-            "char6": "LOUIS",
-            "short": "Louisville",
-            "seo": "louisville",
-            "full": ""
-          },
-          "winner": false,
-          "seed": "1",
-          "description": "",
-          "rank": "",
-          "conferences": [
-            {
-              "conferenceName": "",
-              "conferenceSeo": "acc"
-            }
-          ]
-        },
-        "finalMessage": "",
-        "title": "Louisville Penn St.",
-        "url": "/game/6645228",
-        "network": "ESPN",
-        "home": {
           "score": "",
           "names": {
             "char6": "PENNST",
@@ -45,6 +22,29 @@
             {
               "conferenceName": "",
               "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Penn St. Louisville",
+        "url": "/game/6645228",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "LOUIS",
+            "short": "Louisville",
+            "seo": "louisville",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
             }
           ]
         },
@@ -73,29 +73,6 @@
         "away": {
           "score": "",
           "names": {
-            "char6": "PITT",
-            "short": "Pittsburgh",
-            "seo": "pittsburgh",
-            "full": ""
-          },
-          "winner": false,
-          "seed": "1",
-          "description": "",
-          "rank": "",
-          "conferences": [
-            {
-              "conferenceName": "",
-              "conferenceSeo": "acc"
-            }
-          ]
-        },
-        "finalMessage": "",
-        "title": "Pittsburgh Wisconsin",
-        "url": "/game/6645229",
-        "network": "ESPN",
-        "home": {
-          "score": "",
-          "names": {
             "char6": "WISC",
             "short": "Wisconsin",
             "seo": "wisconsin",
@@ -109,6 +86,29 @@
             {
               "conferenceName": "",
               "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Wisconsin Pittsburgh",
+        "url": "/game/6645229",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PITT",
+            "short": "Pittsburgh",
+            "seo": "pittsburgh",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
             }
           ]
         },

@@ -10,16 +10,16 @@ _None flagged this week — check data/rivalries.json if that's unexpected._
 
 ## 👀 Players & Freshmen to Watch
 
-- **Louisville @ Penn St.** — 2026-12-17
+- **Penn St. @ Louisville** — 2026-12-17
     - Kennedy Martin — Kills Per Set: 5.70
     - Alexis Stucky — Assists Per Set: 11.02
-- **Pittsburgh @ Wisconsin** — 2026-12-17
-    - Charlie Fuerbringer — Assists Per Set: 11.47
+- **Wisconsin @ Pittsburgh** — 2026-12-17
     - Olivia Babcock — Kills Per Set: 6.13
     - Izzy Starck — Assists Per Set: 10.69
+    - Charlie Fuerbringer — Assists Per Set: 11.47
 
 ## 🏅 Conference Honors (for last week's play)
 
 _Nothing picked up yet — honors usually post Monday evening through Tuesday, and this report refreshes automatically then. If it's still empty after Wednesday, see the FIRST RUN NOTE in fetch_weekly_report.py to tune the scraper._
 
-_Generated 2026-12-15 09:39 UTC_
+_Generated 2026-12-15 16:19 UTC_
