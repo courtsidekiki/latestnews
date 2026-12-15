@@ -1,0 +1,135 @@
+{
+  "inputMD5Sum": "3de4cd334459692a6d2ab30e51af0360",
+  "instanceId": "d41d8cd98f00b204e9800998ecf8427e",
+  "updated_at": "2026-12-15 09:38:55",
+  "games": [
+    {
+      "game": {
+        "gameID": "6645228",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "LOUIS",
+            "short": "Louisville",
+            "seo": "louisville",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Louisville Penn St.",
+        "url": "/game/6645228",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "PENNST",
+            "short": "Penn St.",
+            "seo": "penn-st",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "6:30 PM ET",
+        "startTimeEpoch": "1797550200",
+        "gameState": "pre",
+        "startDate": "12/17/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 501,
+        "bracketRound": 5,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 5,
+            "title": "Semifinals",
+            "subtitle": ""
+          }
+        }
+      }
+    },
+    {
+      "game": {
+        "gameID": "6645229",
+        "away": {
+          "score": "",
+          "names": {
+            "char6": "PITT",
+            "short": "Pittsburgh",
+            "seo": "pittsburgh",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "1",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "acc"
+            }
+          ]
+        },
+        "finalMessage": "",
+        "title": "Pittsburgh Wisconsin",
+        "url": "/game/6645229",
+        "network": "ESPN",
+        "home": {
+          "score": "",
+          "names": {
+            "char6": "WISC",
+            "short": "Wisconsin",
+            "seo": "wisconsin",
+            "full": ""
+          },
+          "winner": false,
+          "seed": "2",
+          "description": "",
+          "rank": "",
+          "conferences": [
+            {
+              "conferenceName": "",
+              "conferenceSeo": "big-ten"
+            }
+          ]
+        },
+        "liveVideoEnabled": true,
+        "startTime": "9:00 PM ET",
+        "startTimeEpoch": "1797559200",
+        "gameState": "pre",
+        "startDate": "12/17/2026",
+        "currentPeriod": "",
+        "contestClock": "0:00",
+        "bracketId": 502,
+        "bracketRound": 5,
+        "championshipId": 6428,
+        "championshipGame": {
+          "round": {
+            "roundNumber": 5,
+            "title": "Semifinals",
+            "subtitle": ""
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Aces Per Set",
-  "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
+  "updated": "Sunday, December 13, 2026 12:12 am - Through games Saturday, December 12, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -161,6 +161,17 @@
     },
     {
       "Rank": "15",
+      "Name": "Brooklyn DeLeye",
+      "Team": "Kentucky",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OH",
+      "S": "105",
+      "Aces": "56",
+      "Per Set": ".53"
+    },
+    {
+      "Rank": "16",
       "Name": "Abbie Hagedorn",
       "Team": "Sacred Heart",
       "Cl": "So.",
@@ -171,7 +182,7 @@
       "Per Set": ".52"
     },
     {
-      "Rank": "16",
+      "Rank": "17",
       "Name": "Sarah Wadsworth",
       "Team": "UNC Asheville",
       "Cl": "Jr.",
@@ -179,17 +190,6 @@
       "Position": "OH",
       "S": "113",
       "Aces": "59",
-      "Per Set": ".52"
-    },
-    {
-      "Rank": "17",
-      "Name": "Brooklyn DeLeye",
-      "Team": "Kentucky",
-      "Cl": "Sr.",
-      "Height": "6-2",
-      "Position": "OH",
-      "S": "102",
-      "Aces": "53",
       "Per Set": ".52"
     },
     {
@@ -381,6 +381,17 @@
     },
     {
       "Rank": "35",
+      "Name": "Valentina Vaulet",
+      "Team": "Oregon",
+      "Cl": "Sr.",
+      "Height": "6-1",
+      "Position": "OH",
+      "S": "106",
+      "Aces": "50",
+      "Per Set": ".47"
+    },
+    {
+      "Rank": "36",
       "Name": "Ines Losada",
       "Team": "Colorado",
       "Cl": "So.",
@@ -391,7 +402,7 @@
       "Per Set": ".47"
     },
     {
-      "Rank": "36",
+      "Rank": "37",
       "Name": "Maya Harris",
       "Team": "Illinois",
       "Cl": "Fr.",
@@ -402,7 +413,7 @@
       "Per Set": ".47"
     },
     {
-      "Rank": "37",
+      "Rank": "38",
       "Name": "Ava Harrington",
       "Team": "Princeton",
       "Cl": "Sr.",
@@ -413,7 +424,7 @@
       "Per Set": ".46"
     },
     {
-      "Rank": "38",
+      "Rank": "39",
       "Name": "Emma Neukirchen",
       "Team": "San Francisco",
       "Cl": "Fr.",
@@ -424,7 +435,7 @@
       "Per Set": ".46"
     },
     {
-      "Rank": "39",
+      "Rank": "40",
       "Name": "Kaira Knox",
       "Team": "Western Ky.",
       "Cl": "So.",
@@ -432,17 +443,6 @@
       "Position": "RS",
       "S": "115",
       "Aces": "53",
-      "Per Set": ".46"
-    },
-    {
-      "Rank": "40",
-      "Name": "Valentina Vaulet",
-      "Team": "Oregon",
-      "Cl": "Sr.",
-      "Height": "6-1",
-      "Position": "OH",
-      "S": "102",
-      "Aces": "47",
       "Per Set": ".46"
     },
     {

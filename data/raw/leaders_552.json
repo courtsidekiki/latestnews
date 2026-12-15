@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Points Per Set",
-  "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
+  "updated": "Sunday, December 13, 2026 12:12 am - Through games Saturday, December 12, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -12,12 +12,12 @@
       "Cl": "Sr.",
       "Height": "6-4",
       "Position": "RS",
-      "S": "97",
-      "Kills": "490",
-      "Aces": "33",
+      "S": "103",
+      "Kills": "536",
+      "Aces": "35",
       "Block Solos": "4",
-      "Block Assists": "108",
-      "Per Set": "5.99"
+      "Block Assists": "113",
+      "Per Set": "6.13"
     },
     {
       "Rank": "2",
@@ -68,12 +68,12 @@
       "Cl": "Sr.",
       "Height": "6-6",
       "Position": "RS",
-      "S": "110",
-      "Kills": "551",
-      "Aces": "30",
+      "S": "114",
+      "Kills": "568",
+      "Aces": "31",
       "Block Solos": "3",
-      "Block Assists": "94",
-      "Per Set": "5.74"
+      "Block Assists": "96",
+      "Per Set": "5.70"
     },
     {
       "Rank": "6",
@@ -110,12 +110,12 @@
       "Cl": "So.",
       "Height": "6-2",
       "Position": "OH",
-      "S": "115",
-      "Kills": "554",
-      "Aces": "32",
+      "S": "125",
+      "Kills": "601",
+      "Aces": "33",
       "Block Solos": "11",
-      "Block Assists": "59",
-      "Per Set": "5.45"
+      "Block Assists": "63",
+      "Per Set": "5.41"
     },
     {
       "Rank": "9",
@@ -152,9 +152,9 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "OH",
-      "S": "102",
-      "Kills": "462",
-      "Aces": "53",
+      "S": "105",
+      "Kills": "475",
+      "Aces": "56",
       "Block Solos": "7",
       "Block Assists": "33",
       "Per Set": "5.28"
@@ -208,11 +208,11 @@
       "Cl": "Fr.",
       "Height": "6-3",
       "Position": "OH",
-      "S": "107",
-      "Kills": "455",
-      "Aces": "36",
+      "S": "110",
+      "Kills": "466",
+      "Aces": "37",
       "Block Solos": "2",
-      "Block Assists": "101",
+      "Block Assists": "107",
       "Per Set": "5.08"
     },
     {
@@ -292,12 +292,12 @@
       "Cl": "So.",
       "Height": "5-10",
       "Position": "OH",
-      "S": "100",
-      "Kills": "450",
+      "S": "105",
+      "Kills": "473",
       "Aces": "16",
       "Block Solos": "5",
-      "Block Assists": "48",
-      "Per Set": "4.95"
+      "Block Assists": "53",
+      "Per Set": "4.96"
     },
     {
       "Rank": "22",
@@ -306,11 +306,11 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "OPP",
-      "S": "116",
-      "Kills": "510",
-      "Aces": "6",
+      "S": "121",
+      "Kills": "532",
+      "Aces": "7",
       "Block Solos": "7",
-      "Block Assists": "101",
+      "Block Assists": "103",
       "Per Set": "4.94"
     },
     {
@@ -329,6 +329,20 @@
     },
     {
       "Rank": "24",
+      "Name": "Torrey Stafford",
+      "Team": "Texas",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OH",
+      "S": "99",
+      "Kills": "443",
+      "Aces": "23",
+      "Block Solos": "1",
+      "Block Assists": "38",
+      "Per Set": "4.91"
+    },
+    {
+      "Rank": "25",
       "Name": "Audrey Ross",
       "Team": "Boston College",
       "Cl": "Sr.",
@@ -342,7 +356,7 @@
       "Per Set": "4.90"
     },
     {
-      "Rank": "25",
+      "Rank": "26",
       "Name": "Cassidy Hartman",
       "Team": "UNI",
       "Cl": "Sr.",
@@ -356,7 +370,7 @@
       "Per Set": "4.90"
     },
     {
-      "Rank": "26",
+      "Rank": "27",
       "Name": "Becca Kelley",
       "Team": "TCU",
       "Cl": "Jr.",
@@ -370,7 +384,7 @@
       "Per Set": "4.89"
     },
     {
-      "Rank": "27",
+      "Rank": "28",
       "Name": "Kaili Doctor",
       "Team": "North Florida",
       "Cl": "Sr.",
@@ -381,20 +395,6 @@
       "Aces": "28",
       "Block Solos": "18",
       "Block Assists": "48",
-      "Per Set": "4.88"
-    },
-    {
-      "Rank": "28",
-      "Name": "Torrey Stafford",
-      "Team": "Texas",
-      "Cl": "Sr.",
-      "Height": "6-2",
-      "Position": "OH",
-      "S": "95",
-      "Kills": "424",
-      "Aces": "22",
-      "Block Solos": "1",
-      "Block Assists": "34",
       "Per Set": "4.88"
     },
     {
@@ -581,6 +581,20 @@
     },
     {
       "Rank": "42",
+      "Name": "Morgan Gaerte",
+      "Team": "Kentucky",
+      "Cl": "Jr.",
+      "Height": "6-5",
+      "Position": "OH",
+      "S": "98",
+      "Kills": "395",
+      "Aces": "17",
+      "Block Solos": "5",
+      "Block Assists": "75",
+      "Per Set": "4.64"
+    },
+    {
+      "Rank": "43",
       "Name": "Kyleene Filimaua",
       "Team": "Florida St.",
       "Cl": "Sr.",
@@ -594,7 +608,7 @@
       "Per Set": "4.62"
     },
     {
-      "Rank": "43",
+      "Rank": "44",
       "Name": "Ally Cordes",
       "Team": "Samford",
       "Cl": "Sr.",
@@ -608,7 +622,7 @@
       "Per Set": "4.59"
     },
     {
-      "Rank": "44",
+      "Rank": "45",
       "Name": "Sydney Jones",
       "Team": "Houston",
       "Cl": "Jr.",
@@ -620,20 +634,6 @@
       "Block Solos": "1",
       "Block Assists": "17",
       "Per Set": "4.59"
-    },
-    {
-      "Rank": "45",
-      "Name": "Morgan Gaerte",
-      "Team": "Kentucky",
-      "Cl": "Jr.",
-      "Height": "6-5",
-      "Position": "OH",
-      "S": "95",
-      "Kills": "376",
-      "Aces": "17",
-      "Block Solos": "5",
-      "Block Assists": "75",
-      "Per Set": "4.58"
     },
     {
       "Rank": "46",
