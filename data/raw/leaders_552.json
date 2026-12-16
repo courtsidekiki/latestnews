@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Points Per Set",
-  "updated": "Sunday, December 13, 2026 12:12 am - Through games Saturday, December 12, 2026",
+  "updated": "Tuesday, December 15, 2026 10:12 pm - Through games Sunday, December 13, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -68,11 +68,11 @@
       "Cl": "Sr.",
       "Height": "6-6",
       "Position": "RS",
-      "S": "114",
-      "Kills": "568",
-      "Aces": "31",
+      "S": "119",
+      "Kills": "590",
+      "Aces": "35",
       "Block Solos": "3",
-      "Block Assists": "96",
+      "Block Assists": "100",
       "Per Set": "5.70"
     },
     {
@@ -152,12 +152,12 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "OH",
-      "S": "105",
-      "Kills": "475",
-      "Aces": "56",
+      "S": "109",
+      "Kills": "489",
+      "Aces": "59",
       "Block Solos": "7",
-      "Block Assists": "33",
-      "Per Set": "5.28"
+      "Block Assists": "34",
+      "Per Set": "5.25"
     },
     {
       "Rank": "12",
@@ -525,6 +525,20 @@
     },
     {
       "Rank": "38",
+      "Name": "Morgan Gaerte",
+      "Team": "Kentucky",
+      "Cl": "Jr.",
+      "Height": "6-5",
+      "Position": "OH",
+      "S": "102",
+      "Kills": "415",
+      "Aces": "19",
+      "Block Solos": "5",
+      "Block Assists": "75",
+      "Per Set": "4.67"
+    },
+    {
+      "Rank": "39",
       "Name": "Parker Duncan",
       "Team": "Arkansas",
       "Cl": "So.",
@@ -538,7 +552,7 @@
       "Per Set": "4.67"
     },
     {
-      "Rank": "39",
+      "Rank": "40",
       "Name": "Avah Armour",
       "Team": "UCF",
       "Cl": "Sr.",
@@ -552,7 +566,7 @@
       "Per Set": "4.67"
     },
     {
-      "Rank": "40",
+      "Rank": "41",
       "Name": "Lauren Jansen",
       "Team": "North Dakota St.",
       "Cl": "Sr.",
@@ -566,7 +580,7 @@
       "Per Set": "4.66"
     },
     {
-      "Rank": "41",
+      "Rank": "42",
       "Name": "Claire Wagstaff",
       "Team": "Gonzaga",
       "Cl": "Jr.",
@@ -578,20 +592,6 @@
       "Block Solos": "8",
       "Block Assists": "65",
       "Per Set": "4.66"
-    },
-    {
-      "Rank": "42",
-      "Name": "Morgan Gaerte",
-      "Team": "Kentucky",
-      "Cl": "Jr.",
-      "Height": "6-5",
-      "Position": "OH",
-      "S": "98",
-      "Kills": "395",
-      "Aces": "17",
-      "Block Solos": "5",
-      "Block Assists": "75",
-      "Per Set": "4.64"
     },
     {
       "Rank": "43",

@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Assists Per Set",
-  "updated": "Sunday, December 13, 2026 12:12 am - Through games Saturday, December 12, 2026",
+  "updated": "Tuesday, December 15, 2026 10:12 pm - Through games Sunday, December 13, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -12,9 +12,9 @@
       "Cl": "So.",
       "Height": "6-1",
       "Position": "S",
-      "S": "105",
-      "Assists": "1261",
-      "Per Set": "12.01"
+      "S": "109",
+      "Assists": "1300",
+      "Per Set": "11.93"
     },
     {
       "Rank": "2",
@@ -23,9 +23,9 @@
       "Cl": "Sr.",
       "Height": "6-1",
       "Position": "S",
-      "S": "102",
-      "Assists": "1215",
-      "Per Set": "11.91"
+      "S": "107",
+      "Assists": "1265",
+      "Per Set": "11.82"
     },
     {
       "Rank": "3",
@@ -56,9 +56,9 @@
       "Cl": "Jr.",
       "Height": "5-11",
       "Position": "S",
-      "S": "124",
-      "Assists": "1422",
-      "Per Set": "11.47"
+      "S": "128",
+      "Assists": "1459",
+      "Per Set": "11.40"
     },
     {
       "Rank": "6",
@@ -78,9 +78,9 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "S",
-      "S": "112",
-      "Assists": "1234",
-      "Per Set": "11.02"
+      "S": "117",
+      "Assists": "1283",
+      "Per Set": "10.97"
     },
     {
       "Rank": "8",
@@ -156,8 +156,8 @@
       "Height": "5-11",
       "Position": "S",
       "S": "125",
-      "Assists": "1356",
-      "Per Set": "10.85"
+      "Assists": "1357",
+      "Per Set": "10.86"
     },
     {
       "Rank": "15",

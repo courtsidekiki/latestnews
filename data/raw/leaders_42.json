@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Aces Per Set",
-  "updated": "Sunday, December 13, 2026 12:12 am - Through games Saturday, December 12, 2026",
+  "updated": "Tuesday, December 15, 2026 10:12 pm - Through games Sunday, December 13, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -139,6 +139,17 @@
     },
     {
       "Rank": "13",
+      "Name": "Brooklyn DeLeye",
+      "Team": "Kentucky",
+      "Cl": "Sr.",
+      "Height": "6-2",
+      "Position": "OH",
+      "S": "109",
+      "Aces": "59",
+      "Per Set": ".54"
+    },
+    {
+      "Rank": "14",
       "Name": "Gabrielle Gilbert",
       "Team": "Norfolk St.",
       "Cl": "Sr.",
@@ -149,7 +160,7 @@
       "Per Set": ".54"
     },
     {
-      "Rank": "14",
+      "Rank": "15",
       "Name": "Sofia Rossi",
       "Team": "Harvard",
       "Cl": "So.",
@@ -158,17 +169,6 @@
       "S": "69",
       "Aces": "37",
       "Per Set": ".54"
-    },
-    {
-      "Rank": "15",
-      "Name": "Brooklyn DeLeye",
-      "Team": "Kentucky",
-      "Cl": "Sr.",
-      "Height": "6-2",
-      "Position": "OH",
-      "S": "105",
-      "Aces": "56",
-      "Per Set": ".53"
     },
     {
       "Rank": "16",
