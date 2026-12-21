@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Assists Per Set",
-  "updated": "Tuesday, December 15, 2026 10:12 pm - Through games Sunday, December 13, 2026",
+  "updated": "Monday, December 21, 2026 7:12 am - Through games Sunday, December 20, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -56,9 +56,9 @@
       "Cl": "Jr.",
       "Height": "5-11",
       "Position": "S",
-      "S": "128",
-      "Assists": "1459",
-      "Per Set": "11.40"
+      "S": "132",
+      "Assists": "1495",
+      "Per Set": "11.33"
     },
     {
       "Rank": "6",
@@ -78,9 +78,9 @@
       "Cl": "Sr.",
       "Height": "6-2",
       "Position": "S",
-      "S": "117",
-      "Assists": "1283",
-      "Per Set": "10.97"
+      "S": "120",
+      "Assists": "1320",
+      "Per Set": "11.00"
     },
     {
       "Rank": "8",
@@ -166,9 +166,9 @@
       "Cl": "Jr.",
       "Height": "6-1",
       "Position": "S",
-      "S": "108",
-      "Assists": "1155",
-      "Per Set": "10.69"
+      "S": "116",
+      "Assists": "1246",
+      "Per Set": "10.74"
     },
     {
       "Rank": "16",
@@ -414,6 +414,17 @@
     },
     {
       "Rank": "38",
+      "Name": "Nayelis Cabello",
+      "Team": "Louisville",
+      "Cl": "Jr.",
+      "Height": "6-0",
+      "Position": "S",
+      "S": "125",
+      "Assists": "1291",
+      "Per Set": "10.33"
+    },
+    {
+      "Rank": "39",
       "Name": "Ariana Rodriguez",
       "Team": "Miami (FL)",
       "Cl": "Sr.",
@@ -422,17 +433,6 @@
       "S": "103",
       "Assists": "1063",
       "Per Set": "10.32"
-    },
-    {
-      "Rank": "39",
-      "Name": "Nayelis Cabello",
-      "Team": "Louisville",
-      "Cl": "Jr.",
-      "Height": "6-0",
-      "Position": "S",
-      "S": "118",
-      "Assists": "1214",
-      "Per Set": "10.29"
     },
     {
       "Rank": "40",

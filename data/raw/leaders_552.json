@@ -1,7 +1,7 @@
 {
   "sport": "Women's Volleyball",
   "title": "Points Per Set",
-  "updated": "Tuesday, December 15, 2026 10:12 pm - Through games Sunday, December 13, 2026",
+  "updated": "Monday, December 21, 2026 7:12 am - Through games Sunday, December 20, 2026",
   "page": 1,
   "pages": 3,
   "data": [
@@ -12,12 +12,12 @@
       "Cl": "Sr.",
       "Height": "6-4",
       "Position": "RS",
-      "S": "103",
-      "Kills": "536",
+      "S": "111",
+      "Kills": "588",
       "Aces": "35",
       "Block Solos": "4",
-      "Block Assists": "113",
-      "Per Set": "6.13"
+      "Block Assists": "123",
+      "Per Set": "6.20"
     },
     {
       "Rank": "2",
@@ -68,12 +68,12 @@
       "Cl": "Sr.",
       "Height": "6-6",
       "Position": "RS",
-      "S": "119",
-      "Kills": "590",
-      "Aces": "35",
+      "S": "122",
+      "Kills": "610",
+      "Aces": "36",
       "Block Solos": "3",
-      "Block Assists": "100",
-      "Per Set": "5.70"
+      "Block Assists": "103",
+      "Per Set": "5.74"
     },
     {
       "Rank": "6",
