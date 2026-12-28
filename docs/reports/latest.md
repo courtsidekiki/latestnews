@@ -1,4 +1,4 @@
-# Courtside Kiki — Week of 2026-12-21 to 2026-12-27
+# Courtside Kiki — Week of 2026-12-28 to 2027-01-03
 
 ## 🔥 Marquee Matchups (Top 25 vs. Top 25)
 
@@ -16,4 +16,4 @@ _No current national leaders on this week's rosters._
 
 _Nothing picked up yet — honors usually post Monday evening through Tuesday, and this report refreshes automatically then. If it's still empty after Wednesday, see the FIRST RUN NOTE in fetch_weekly_report.py to tune the scraper._
 
-_Generated 2026-12-23 19:47 UTC_
+_Generated 2026-12-28 22:05 UTC_
